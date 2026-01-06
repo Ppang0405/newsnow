@@ -322,6 +322,15 @@
     "color": "orange",
     "interval": 600000
   },
+  "lobsters": {
+    "name": "Lobsters",
+    "type": "realtime",
+    "desc": "Computing-focused community with invite-only membership",
+    "column": "tech",
+    "home": "https://lobste.rs/",
+    "color": "rose",
+    "interval": 600000
+  },
   "producthunt": {
     "name": "Product Hunt",
     "type": "hottest",

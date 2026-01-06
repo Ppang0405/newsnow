@@ -258,6 +258,14 @@ export const originSources = {
     type: "hottest",
     home: "https://news.ycombinator.com/",
   },
+  "lobsters": {
+    name: "Lobsters",
+    color: "rose",
+    column: "tech",
+    type: "realtime",
+    home: "https://lobste.rs/",
+    desc: "Computing-focused community with invite-only membership",
+  },
   "producthunt": {
     name: "Product Hunt",
     color: "red",
